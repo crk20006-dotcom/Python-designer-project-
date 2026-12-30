@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 598" width="1080" height="598">
+<title>Bolt circle / 180 × 120 mm</title>
+<defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+<path d="M0 22V0H22" stroke="#dce4e5" fill="none"/></pattern></defs>
+<rect width="1080" height="598" fill="#f5f8f7"/>
+<rect x="0" y="82" width="750" height="515" fill="url(#grid)"/>
+<path d="M0 82H1080M750 82V600" stroke="#c8d5d3"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#142c39">
+<path d="M36 26h30v30H36z" fill="#ec622a"/><circle cx="51" cy="41" r="7" fill="#f5f8f7"/>
+<text x="82" y="50" font-size="26" font-weight="bold">PlateSketch</text>
+<text x="1038" y="48" text-anchor="end" font-size="16" letter-spacing="2">PLAN VIEW   /   MM</text>
+<rect x="129.0" y="137.0" width="522.0" height="348.0" stroke="#1a4754" stroke-width="2.4" fill="#d1e6e6"/>
+<path d="M115.0 311h550.0M390 123.0v376.0" stroke="#6e9299" stroke-dasharray="12 5 2 5"/>
+<path d="M129.0 492.0v32m0 -9h522.0m0 9v-32 M122.0 137.0h-32m9 0v348.0m9 0h-18" fill="none" stroke="#395568"/>
+<text x="390" y="539.0" text-anchor="middle" font-size="18">180 mm</text>
+<text transform="translate(89.0 311) rotate(-90)" text-anchor="middle" font-size="18">120 mm</text>
+<circle cx="390" cy="311" r="127.6" stroke="#397785" stroke-dasharray="6 4" fill="none"/>
+<circle cx="517.5999999999999" cy="311.0" r="11.6" fill="#f5f8f7" stroke="#164758" stroke-width="2"/>
+<path d="M511.5999999999999 311.0h12M517.5999999999999 305.0v12" stroke="#de521d" stroke-width="1.5"/>
+<circle cx="453.8" cy="200.49515780000002" r="11.6" fill="#f5f8f7" stroke="#164758" stroke-width="2"/>
+<path d="M447.8 200.49515780000002h12M453.8 194.49515780000002v12" stroke="#de521d" stroke-width="1.5"/>
+<circle cx="326.2" cy="200.49515780000002" r="11.6" fill="#f5f8f7" stroke="#164758" stroke-width="2"/>
+<path d="M320.2 200.49515780000002h12M326.2 194.49515780000002v12" stroke="#de521d" stroke-width="1.5"/>
+<circle cx="262.4" cy="311.0" r="11.6" fill="#f5f8f7" stroke="#164758" stroke-width="2"/>
+<path d="M256.4 311.0h12M262.4 305.0v12" stroke="#de521d" stroke-width="1.5"/>
+<circle cx="326.2" cy="421.5048422" r="11.6" fill="#f5f8f7" stroke="#164758" stroke-width="2"/>
+<path d="M320.2 421.5048422h12M326.2 415.5048422v12" stroke="#de521d" stroke-width="1.5"/>
+<circle cx="453.8" cy="421.5048422" r="11.6" fill="#f5f8f7" stroke="#164758" stroke-width="2"/>
+<path d="M447.8 421.5048422h12M453.8 415.5048422v12" stroke="#de521d" stroke-width="1.5"/>
+<circle cx="390.0" cy="311.0" r="63.8" fill="#f5f8f7" stroke="#164758" stroke-width="2"/>
+<path d="M384.0 311.0h12M390.0 305.0v12" stroke="#de521d" stroke-width="1.5"/>
+<circle cx="129.0" cy="485.0" r="5" fill="#e55c24"/>
+<text x="786" y="136" fill="#476775" font-size="14" letter-spacing="1.6">PATTERN</text>
+<text x="786" y="168" font-size="23" font-weight="bold">Bolt circle</text>
+<text x="786" y="224" fill="#476775" font-size="14" letter-spacing="1.6">HOLES</text>
+<text x="786" y="256" font-size="23" font-weight="bold">6 × Ø8</text>
+<text x="786" y="312" fill="#476775" font-size="14" letter-spacing="1.6">SPACING</text>
+<text x="786" y="344" font-size="23" font-weight="bold">PCD 88</text>
+<text x="786" y="400" fill="#476775" font-size="14" letter-spacing="1.6">CENTRE BORE</text>
+<text x="786" y="432" font-size="23" font-weight="bold">Ø44</text>
+<text x="786" y="488" fill="#476775" font-size="14" letter-spacing="1.6">MIN. CLEARANCE</text>
+<text x="786" y="520" font-size="23" font-weight="bold">17.895 mm</text>
+<text x="786" y="558" font-size="15" fill="#476775">Origin at bottom left · X →   Y ↑</text></g></svg>
